@@ -9,7 +9,7 @@ senateur_ref,civ,nom,prenom,etat,groupe_libelle,departement,commission,num_depar
 14189C,M.,Arnaud,Jean-Michel,ACTIF,UCI,Hautes-Alpes,commission des lois,05,Provence-Alpes-Côte d'Azur
 19631V,Mme,Artigalas,Viviane,ACTIF,SER,Hautes-Pyrénées,commission des affaires économiques,65,Occitanie
 14137P,M.,Aubey,François,ACTIF,RDSE,Calvados,commission de l'aménagement du territoire et du développement durable,14,Normandie
-20112S,M.,Bacchi,Jérémy,ACTIF,CRCE-K,Bouches-du-Rhône,commission de la culture,13,Provence-Alpes-Côte d'Azur
+20112S,M.,Bacchi,Jérémy,ACTIF,CRCE-K,Bouches-du-Rhône,commission des affaires étrangères,13,Provence-Alpes-Côte d'Azur
 21084L,M.,Barros,Pierre,ACTIF,CRCE-K,Val-d'Oise,commission des finances,95,Ile-de-France
 21460Q,M.,Basquin,Alexandre,ACTIF,CRCE-K,Nord,commission de l'aménagement du territoire et du développement durable,59,Hauts-de-France
 21674D,Mme,Baude,Véronique,ACTIF,Les Républicains,Ain,commission de l'aménagement du territoire et du développement durable,01,Auvergne-Rhône-Alpes
@@ -345,5 +345,5 @@ senateur_ref,civ,nom,prenom,etat,groupe_libelle,departement,commission,num_depar
 20266L,Mme,Vogel,Mélanie,ACTIF,GEST,Français établis hors de France,commission des affaires étrangères,099,Français établis hors de France
 19585H,M.,Wattebled,Dany,ACTIF,RDSE,Nord,commission des lois,59,Hauts-de-France
 21082J,M.,Weber,Michaël,ACTIF,SER,Moselle,commission de l'aménagement du territoire et du développement durable,57,Grand Est
-21030V,M.,Xowie,Robert Wienie,ACTIF,CRCE-K,Nouvelle-Calédonie,commission des affaires étrangères,988,Nouvelle-Calédonie
+21030V,M.,Xowie,Robert Wienie,ACTIF,CRCE-K,Nouvelle-Calédonie,commission de la culture,988,Nouvelle-Calédonie
 21077M,M.,Ziane,Adel,ACTIF,SER,Seine-Saint-Denis,commission de la culture,93,Ile-de-France
